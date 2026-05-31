@@ -1,0 +1,21 @@
+{
+  "name": "streamforge",
+  "version": "1.2.4",
+  "description": "Real-time data pipeline orchestration with stream processing",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["data-pipeline", "stream-processing", "etl", "real-time"],
+  "author": "playfartchamp",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "kafkajs": "^2.2.4",
+    "redis": "^4.6.7",
+    "pg": "^8.11.3",
+    "mongodb": "^6.3.0",
+    "aws-sdk": "^2.1498.0"
+  }
+}
